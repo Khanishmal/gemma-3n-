@@ -6,11 +6,11 @@ import 'dart:typed_data';
 
 class ApiService {
   // Your new API key
-  final String _apiKey = 'AIzaSyCEt_I2340rFM7tmCMYp1HMyzbFsVjmej8';
+  final String _apiKey = 'AIzaSyCBpVWc_XnCIuCjj6lupTHDW4HYrIFfh_E';
   
   // Use a multi-modal model that supports both text and images
- final String _modelName = 'gemini-2.0-flash';
-final String _endpointUrl = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent';
+ final String _modelName = 'gemma-3n';
+
 
   Future<String> sendTextPrompt(String prompt) async {
     final url = Uri.parse('$_endpointUrl?key=$_apiKey');
@@ -38,7 +38,7 @@ final String _endpointUrl = 'https://generativelanguage.googleapis.com/v1beta/mo
       throw Exception('Failed to get response from API: ${response.body}');
     }
   }
-
+final String _endpointUrl = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent';
   // Use this for mobile and desktop (non-web)
   Future<String> sendImagePrompt(String prompt, File imageFile) async {
     final url = Uri.parse('$_endpointUrl?key=$_apiKey');
